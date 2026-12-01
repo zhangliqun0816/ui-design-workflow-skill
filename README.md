@@ -45,9 +45,23 @@ git -C ~/.claude/skills/ui-design-workflow pull
 git submodule add https://github.com/zhangliqun0816/ui-design-workflow-skill.git .claude/skills/ui-design-workflow
 ```
 
-### Other agents
+### WorkBuddy
 
-The `SKILL.md` body is plain Markdown with no tool-specific syntax. Point Codex, Cursor, or a custom agent at it directly, or copy it into that tool's skill/prompt directory. The `references/` and `templates/` folders are loaded on demand, so include them.
+```bash
+git clone https://github.com/zhangliqun0816/ui-design-workflow-skill.git ~/.workbuddy/skills/ui-design-workflow
+```
+
+### ChatGPT, 豆包, Codex, Cursor and others
+
+These platforms cannot read a skill folder, and some cap instruction length (a ChatGPT Custom GPT allows 8,000 characters; `SKILL.md` is about 15,500). Ready-made compact versions are in `portable/`:
+
+| File | Use |
+|---|---|
+| `portable/chatgpt-instructions.en.md` | English, about 5,300 characters. Paste into Custom GPT Instructions |
+| `portable/instructions.zh.md` | 中文精简版，适合豆包等中文平台 |
+| `portable/ui-design-workflow-full.md` | Everything in one file. Upload as Knowledge or attach to a chat |
+
+Step-by-step per platform, and what does not transfer, is in [PLATFORMS.md](PLATFORMS.md). Regenerate the full bundle after editing any source file with `./scripts/build-portable.sh`.
 
 ## What is in here
 
@@ -63,6 +77,12 @@ templates/
   homepage-approval-and-design-lock.md
   page-specification.md
   visual-qa.md
+examples/
+  golden-path.md                      worked example of one calibration round and one lock
+portable/                             compact and single-file versions for other platforms
+scripts/
+  build-portable.sh                   regenerates portable/ui-design-workflow-full.md
+PLATFORMS.md                          per-platform install notes
 .claude-plugin/
   marketplace.json                    makes `claude plugin marketplace add` work
   plugin.json

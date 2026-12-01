@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.2.0
+
+### Added
+- `portable/` with a compact English version (about 5,300 characters, fits ChatGPT's 8,000-character Custom GPT limit), a compact Chinese version, and a generated single-file full bundle.
+- `scripts/build-portable.sh` to regenerate the full bundle from the sources.
+- `PLATFORMS.md` with install steps for WorkBuddy, ChatGPT, 豆包 and other chat apps, and Codex/Cursor, plus a list of what does not transfer (persistent taste profile, web search, browser QA).
+
+### Changed
+- `SKILL.md` frontmatter: removed quotation marks from the `description` value, because WorkBuddy's YAML parser is reported to reject quoted values.
+- README install section now covers WorkBuddy and points to `PLATFORMS.md` for platforms that cannot read a skill folder.
+
 ## 2.1.0
 
 Fixes to the v2.0 package that would have caused data loss or a broken install.
