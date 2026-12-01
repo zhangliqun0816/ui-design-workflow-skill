@@ -1,7 +1,7 @@
 {
   "name": "ui-design-workflow",
   "description": "Taste-adaptive, homepage-first website and SaaS UI design workflow. Covers project brief, reference discovery and calibration, homepage-only design, design-system lock with CSS/JSON tokens, remaining-page design, coding-agent handoff, and screenshot-based visual QA.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "author": {
     "name": "zhangliqun0816"
   },

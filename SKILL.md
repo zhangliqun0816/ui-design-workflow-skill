@@ -3,7 +3,7 @@ name: ui-design-workflow
 description: A phased, taste-adaptive website and SaaS UI design workflow. Takes a product from brief, through taste-calibrated reference discovery and a homepage-only design pass, to a locked design system, remaining-page design, coding-agent handoff, and screenshot-based visual QA. Use when the user wants UI inspiration, reference-site analysis, a design system, landing page / marketing site / dashboard design, coding-agent UI instructions, or visual review of screenshots. Also use when the user asks in Chinese for 设计网站, UI 灵感, or 参考网站分析. Not for unrelated writing, backend-only engineering, or small code fixes with no UI scope.
 license: MIT
 metadata:
-  version: 2.2.0
+  version: 2.3.0
 ---
 
 # UI Design Workflow — Taste Adaptive, Homepage First

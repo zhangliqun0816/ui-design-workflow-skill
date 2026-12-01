@@ -1,15 +1,26 @@
 # Changelog
 
+## 2.3.0
+
+### Added
+- `prompt.md` (2,635 characters) and `prompt.zh.md` (1,056 characters): one compressed, platform-neutral prompt that fits any instruction field. Replaces the two longer per-platform variants.
+- README now lists install steps for every supported platform in one place: Claude Code (plugin, personal skill, project scope), WorkBuddy (directory and drag-in), ChatGPT, 豆包 and other Chinese chat apps, Coze, Cursor, Codex CLI, Claude.ai Projects, and a generic paste-anywhere row.
+
+### Changed
+- README rewritten in Chinese for the primary audience, with a file-comparison table and an explicit "what you lose when you switch platforms" table.
+- `portable/ui-design-workflow-full.md` regenerated from the current sources (29,771 characters).
+
+### Removed
+- `PLATFORMS.md`, `portable/chatgpt-instructions.en.md` and `portable/instructions.zh.md`. Their content is now either in the README or superseded by `prompt.md` / `prompt.zh.md`.
+
 ## 2.2.0
 
 ### Added
-- `portable/` with a compact English version (about 5,300 characters, fits ChatGPT's 8,000-character Custom GPT limit), a compact Chinese version, and a generated single-file full bundle.
+- `portable/` with a compact English version, a compact Chinese version, and a generated single-file full bundle.
 - `scripts/build-portable.sh` to regenerate the full bundle from the sources.
-- `PLATFORMS.md` with install steps for WorkBuddy, ChatGPT, 豆包 and other chat apps, and Codex/Cursor, plus a list of what does not transfer (persistent taste profile, web search, browser QA).
 
 ### Changed
 - `SKILL.md` frontmatter: removed quotation marks from the `description` value, because WorkBuddy's YAML parser is reported to reject quoted values.
-- README install section now covers WorkBuddy and points to `PLATFORMS.md` for platforms that cannot read a skill folder.
 
 ## 2.1.0
 
