@@ -1,0 +1,31 @@
+{
+  "name": "ui-design-workflow",
+  "owner": {
+    "name": "zhangliqun0816"
+  },
+  "metadata": {
+    "description": "Taste-adaptive, homepage-first website UI design workflow for Claude Code and other coding agents",
+    "version": "2.1.0"
+  },
+  "plugins": [
+    {
+      "name": "ui-design-workflow",
+      "source": "./",
+      "description": "A phased website and SaaS UI design workflow: project brief, taste-calibrated reference discovery, homepage-only design, locked design system with machine-usable tokens, remaining pages, coding-agent handoff, and screenshot-based visual QA.",
+      "version": "2.1.0",
+      "author": {
+        "name": "zhangliqun0816"
+      },
+      "keywords": [
+        "ui",
+        "ux",
+        "design-system",
+        "landing-page",
+        "dashboard",
+        "design-review",
+        "claude-code"
+      ],
+      "category": "design"
+    }
+  ]
+}

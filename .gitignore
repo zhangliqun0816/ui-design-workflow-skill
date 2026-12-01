@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.zip
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Local project artifacts produced by the workflow
+docs/
+design-references/
+
+# Local taste profile, if someone keeps it beside the skill
+*taste*.local.md
